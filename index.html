@@ -37,7 +37,6 @@
       line-height: 1.65;
     }
 
-    /* Sticky Navbar */
     header {
       background: linear-gradient(135deg, var(--saffron-deep), var(--saffron));
       color: #fff;
@@ -96,17 +95,11 @@
       font-size: 0.85rem;
       cursor: pointer;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-      transition: transform 0.15s;
     }
 
-    .lang-btn:hover {
-      transform: scale(1.04);
-    }
-
-    /* Hero */
     .hero {
-      background: linear-gradient(rgba(40, 16, 4, 0.72), rgba(40, 16, 4, 0.76)),
-                  url('https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      background: linear-gradient(rgba(40, 16, 4, 0.74), rgba(40, 16, 4, 0.78)),
+                  url('https://upload.wikimedia.org/wikipedia/commons/7/74/Radharani_Temple_Barsana_2.jpg') center/cover no-repeat;
       color: #fff;
       text-align: center;
       padding: 4.2rem 5% 3.5rem;
@@ -164,7 +157,6 @@
       text-decoration: none;
     }
 
-    /* Sections */
     section {
       padding: 3.5rem 5%;
     }
@@ -189,11 +181,10 @@
     .section-subtitle {
       color: var(--text-muted);
       font-size: 0.95rem;
-      max-width: 680px;
+      max-width: 720px;
       margin: 0 auto;
     }
 
-    /* Gallery & Filter */
     .gallery-bg {
       background: var(--warm-bg);
     }
@@ -245,8 +236,9 @@
 
     .photo-card img {
       width: 100%;
-      height: 200px;
+      height: 215px;
       object-fit: cover;
+      object-position: top center;
       display: block;
     }
 
@@ -277,7 +269,6 @@
       color: var(--text-muted);
     }
 
-    /* About Cards */
     .about-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
@@ -298,7 +289,6 @@
       font-size: 1.12rem;
     }
 
-    /* Interactive Braj Dham Map Section */
     .map-bg {
       background: linear-gradient(135deg, #fff4e2, #ffe3b8);
     }
@@ -368,7 +358,16 @@
       font-size: 0.9rem;
     }
 
-    /* Members Section */
+    .inclusive-banner {
+      background: #fff8e7;
+      border: 1.5px solid #f5c478;
+      border-radius: 14px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.4rem;
+      color: var(--text-dark);
+      font-size: 0.9rem;
+    }
+
     .member-controls {
       display: flex;
       justify-content: space-between;
@@ -396,15 +395,15 @@
 
     .members-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 15px;
     }
 
     .member-card {
       background: #fff;
       border: 1px solid #f4dec0;
       border-radius: 14px;
-      padding: 1.15rem;
+      padding: 1.1rem;
       box-shadow: 0 6px 16px rgba(230, 81, 0, 0.08);
       display: flex;
       align-items: center;
@@ -412,8 +411,8 @@
     }
 
     .avatar {
-      width: 46px;
-      height: 46px;
+      width: 44px;
+      height: 44px;
       border-radius: 50%;
       background: linear-gradient(135deg, var(--saffron), var(--gold));
       color: #fff;
@@ -422,27 +421,26 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      font-size: 1.05rem;
+      font-size: 1rem;
     }
 
     .member-name {
       font-weight: 700;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       color: var(--text-dark);
     }
 
     .member-role {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--saffron-deep);
       font-weight: 600;
     }
 
     .member-note {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--text-muted);
     }
 
-    /* Donation / UPI QR Section */
     .donate-bg {
       background: var(--warm-bg);
     }
@@ -459,28 +457,31 @@
       align-items: center;
     }
 
-    .upi-row {
+    .locked-upi-box {
+      background: #fff8eb;
+      border: 1.5px solid #f0be74;
+      border-radius: 12px;
+      padding: 12px 14px;
       display: flex;
+      justify-content: space-between;
+      align-items: center;
       gap: 10px;
       flex-wrap: wrap;
       margin: 12px 0;
     }
 
-    .upi-input {
-      flex: 1;
-      min-width: 210px;
-      padding: 10px 14px;
-      border: 1.5px solid #e0c4a0;
-      border-radius: 10px;
-      font-size: 0.95rem;
-      font-weight: 600;
+    .locked-upi-text {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-dark);
+      user-select: all;
     }
 
     .copy-btn {
       background: var(--saffron);
       color: #fff;
       border: none;
-      padding: 10px 18px;
+      padding: 9px 16px;
       border-radius: 10px;
       font-weight: 600;
       cursor: pointer;
@@ -559,7 +560,6 @@
 </head>
 <body>
 
-  <!-- Header -->
   <header>
     <div class="logo">🙏 <span data-i18n="brand">Daan Dharm Mathura Dau Ji</span></div>
     <div class="nav-right">
@@ -573,39 +573,36 @@
     </div>
   </header>
 
-  <!-- Hero -->
   <section class="hero">
-    <span class="badge" data-i18n="heroBadge">✨ Radhe Radhe • Jai Dau Ji Maharaj • Seva Parmo Dharmah ✨</span>
+    <span class="badge" data-i18n="heroBadge">✨ Radhe Radhe • Jai Dau Ji Maharaj • Family Help & Seva ✨</span>
     <h1 data-i18n="heroTitle">Daan Dharm Mathura Dau Ji</h1>
     <p data-i18n="heroDesc">
-      A devoted community seva group bringing together helpers, devotees, and families for Annadaan, Gau Seva, Vastra Daan, and spiritual harmony across Braj and Uttar Pradesh.
+      A devoted family-help community group bringing together helpers, devotees, and families for ration support, meal assistance, clothing help, and compassionate care.
     </p>
     <div class="hero-actions">
-      <a href="#donate" class="btn-gold" data-i18n="heroBtnDonate">Support Seva (UPI QR)</a>
+      <a href="#donate" class="btn-gold" data-i18n="heroBtnDonate">Support Family Help (UPI QR)</a>
       <a href="#map-section" class="btn-outline" data-i18n="heroBtnMap">Explore Braj Dham Map</a>
     </div>
   </section>
 
-  <!-- Live / Filterable Photo Gallery: Sacred Dhams + Helpers & Seva -->
   <section id="gallery" class="gallery-bg">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title" data-i18n="galleryTitle">Sacred Dham & Seva Helper Gallery</h2>
+        <h2 class="section-title" data-i18n="galleryTitle">Sacred Dham & Family Help Gallery</h2>
         <p class="section-subtitle" data-i18n="gallerySub">
-          Uplifting darshan and helping-hand moments. Replace any image URL with your own group photos anytime.
+          Banke Bihari Ji, Radha Vallabh Ji, Radha Raman Ji, Radha Rani Barsana, Dauji Mandir, and family-help moments.
         </p>
       </div>
 
       <div class="filter-bar">
         <button class="filter-btn active" onclick="filterGallery('all', this)" data-i18n="filterAll">All (8)</button>
         <button class="filter-btn" onclick="filterGallery('dham', this)" data-i18n="filterDham">Sacred Dhams (5)</button>
-        <button class="filter-btn" onclick="filterGallery('helper', this)" data-i18n="filterHelper">Helpers & Seva (3)</button>
+        <button class="filter-btn" onclick="filterGallery('family', this)" data-i18n="filterFamily">Family Help (3)</button>
       </div>
 
       <div class="gallery-grid" id="galleryGrid">
-        <!-- 1. Banke Bihari Ji -->
         <div class="photo-card" data-category="dham">
-          <img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80" alt="Banke Bihari Temple Vrindavan">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Banke_Bihari_Vrindavan.jpg" alt="Banke Bihari Temple Vrindavan">
           <div class="body">
             <span class="tag" data-i18n="tagDham">Sacred Dham</span>
             <h3 data-i18n="tBankeTitle">Banke Bihari Ji (Vrindavan)</h3>
@@ -613,29 +610,8 @@
           </div>
         </div>
 
-        <!-- 2. Radha Rani Barsana -->
         <div class="photo-card" data-category="dham">
-          <img src="https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=800&q=80" alt="Radha Rani Temple Barsana">
-          <div class="body">
-            <span class="tag" data-i18n="tagDham">Sacred Dham</span>
-            <h3 data-i18n="tBarsanaTitle">Radha Rani Ji (Barsana)</h3>
-            <p data-i18n="tBarsanaDesc">Shri Ji temple atop Bhanugarh hill—heart of Radha bhakti and warmth.</p>
-          </div>
-        </div>
-
-        <!-- 3. Radha Raman Ji -->
-        <div class="photo-card" data-category="dham">
-          <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80" alt="Radha Raman Temple Vrindavan">
-          <div class="body">
-            <span class="tag" data-i18n="tagDham">Sacred Dham</span>
-            <h3 data-i18n="tRamanTitle">Radha Raman Ji (Vrindavan)</h3>
-            <p data-i18n="tRamanDesc">Historic self-manifested deity shrine known for timeless kirtan & seva.</p>
-          </div>
-        </div>
-
-        <!-- 4. Radha Vallabh Ji -->
-        <div class="photo-card" data-category="dham">
-          <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=800&q=80" alt="Radha Vallabh Temple Vrindavan">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Radhavallabhlalj.jpg" alt="Radha Vallabh Temple Vrindavan">
           <div class="body">
             <span class="tag" data-i18n="tagDham">Sacred Dham</span>
             <h3 data-i18n="tVallabhTitle">Radha Vallabh Ji (Vrindavan)</h3>
@@ -643,9 +619,26 @@
           </div>
         </div>
 
-        <!-- 5. Dauji / Baldeo Ji -->
         <div class="photo-card" data-category="dham">
-          <img src="https://images.unsplash.com/photo-1514222134-b5763ce07ca2?auto=format&fit=crop&w=800&q=80" alt="Dauji Temple Baldeo Mathura">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Radha_Raman_Temple_2.jpg" alt="Radha Raman Temple Vrindavan">
+          <div class="body">
+            <span class="tag" data-i18n="tagDham">Sacred Dham</span>
+            <h3 data-i18n="tRamanTitle">Radha Raman Ji (Vrindavan)</h3>
+            <p data-i18n="tRamanDesc">Historic temple of Shri Radha Raman Ji in Vrindavan.</p>
+          </div>
+        </div>
+
+        <div class="photo-card" data-category="dham">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Radharani_Temple_Barsana_2.jpg" alt="Radha Rani Temple Barsana">
+          <div class="body">
+            <span class="tag" data-i18n="tagDham">Sacred Dham</span>
+            <h3 data-i18n="tBarsanaTitle">Radha Rani Ji (Barsana)</h3>
+            <p data-i18n="tBarsanaDesc">Shri Ji temple atop Bhanugarh hill in Barsana.</p>
+          </div>
+        </div>
+
+        <div class="photo-card" data-category="dham">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Radharani_Temple_Barsana_2.jpg" alt="Dauji Baldeo Braj Dham">
           <div class="body">
             <span class="tag" data-i18n="tagDham">Sacred Dham</span>
             <h3 data-i18n="tDaujiTitle">Dauji / Baldeo Ji (Mathura)</h3>
@@ -653,71 +646,66 @@
           </div>
         </div>
 
-        <!-- 6. Helper / Annadaan Seva -->
-        <div class="photo-card" data-category="helper">
-          <img src="https://images.unsplash.com/photo-1593113630400-ea4288922497?auto=format&fit=crop&w=800&q=80" alt="Food distribution helpers">
+        <div class="photo-card" data-category="family">
+          <img src="https://images.unsplash.com/photo-1593113630400-ea4288922497?auto=format&fit=crop&w=800&q=80" alt="Family food and ration help">
           <div class="body">
-            <span class="tag" data-i18n="tagHelper">Seva & Helpers</span>
-            <h3 data-i18n="hFoodTitle">Annadaan & Meal Helpers</h3>
-            <p data-i18n="hFoodDesc">Volunteers serving fresh meals and prasad to families and elders.</p>
+            <span class="tag" data-i18n="tagFamily">Family Help</span>
+            <h3 data-i18n="fMealTitle">Family Ration & Meal Support</h3>
+            <p data-i18n="fMealDesc">Helping struggling households with groceries, food kits, and essential meals.</p>
           </div>
         </div>
 
-        <!-- 7. Helper / Community Care -->
-        <div class="photo-card" data-category="helper">
-          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=800&q=80" alt="Helping hands community seva">
+        <div class="photo-card" data-category="family">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=800&q=80" alt="Helping families in need">
           <div class="body">
-            <span class="tag" data-i18n="tagHelper">Seva & Helpers</span>
-            <h3 data-i18n="hCareTitle">Compassionate Community Care</h3>
-            <p data-i18n="hCareDesc">Standing together to support neighbors in need with dignity and care.</p>
+            <span class="tag" data-i18n="tagFamily">Family Help</span>
+            <h3 data-i18n="fCareTitle">Direct Family Assistance</h3>
+            <p data-i18n="fCareDesc">Standing beside families during hardship with care, warmth, and practical help.</p>
           </div>
         </div>
 
-        <!-- 8. Helper / Gau & Elder Support -->
-        <div class="photo-card" data-category="helper">
-          <img src="https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?auto=format&fit=crop&w=800&q=80" alt="Gau seva support">
+        <div class="photo-card" data-category="family">
+          <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=80" alt="Family and children support">
           <div class="body">
-            <span class="tag" data-i18n="tagHelper">Seva & Helpers</span>
-            <h3 data-i18n="hGauTitle">Gau Seva & Fodder Drive</h3>
-            <p data-i18n="hGauDesc">Caring for cows with green fodder, water, and shelter assistance.</p>
+            <span class="tag" data-i18n="tagFamily">Family Help</span>
+            <h3 data-i18n="fChildTitle">Family & Children Support</h3>
+            <p data-i18n="fChildDesc">Supporting families with everyday essentials and school supplies for children.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- About & Group Details -->
   <section id="about">
     <div class="container">
       <div class="section-header">
         <h2 class="section-title" data-i18n="aboutTitle">About Daan Dharm Mathura Dau Ji</h2>
-        <p class="section-subtitle" data-i18n="aboutSub">Clear details about who we are, how seva works, and how anyone can join.</p>
+        <p class="section-subtitle" data-i18n="aboutSub">Clear details about our family-help mission, transparency, and how anyone can join.</p>
       </div>
 
       <div class="about-grid">
         <div class="info-card">
-          <h3 data-i18n="about1Title">🕉️ Our Mission</h3>
+          <h3 data-i18n="about1Title">🕉️ Family-First Mission</h3>
           <p data-i18n="about1Desc">
-            Inspired by Dauji Maharaj, Banke Bihari Ji, Radha Vallabh Ji, Radha Raman Ji, and Radha Rani Ji, we organize community charity, food drives, and devotional seva.
+            Inspired by Dauji Maharaj, Banke Bihari Ji, Radha Vallabh Ji, Radha Raman Ji, and Radha Rani Ji, our group focuses on direct help for families in need.
           </p>
         </div>
         <div class="info-card">
           <h3 data-i18n="about2Title">🤝 Open & Transparent</h3>
           <p data-i18n="about2Desc">
-            Anyone can check group updates, see active members, and verify seva details directly with group admins before contributing.
+            Anyone can check group updates, see active members, and verify family-help details directly with group admins before contributing.
           </p>
         </div>
         <div class="info-card">
           <h3 data-i18n="about3Title">🌿 Easy to Join</h3>
           <p data-i18n="about3Desc">
-            Whether you contribute time, food grains, clothes, or UPI seva, every member's effort matters in our Seva Parivar.
+            Whether you contribute time, ration items, clothes, or UPI support, every member's effort helps lift up a family.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Interactive Map of Dauji Mathura, Banke Bihari, Radha Vallabh, Radha Raman & Radha Rani Barsana -->
   <section id="map-section" class="map-bg">
     <div class="container">
       <div class="section-header">
@@ -745,13 +733,13 @@
         </iframe>
         <div class="map-details">
           <div>
-            <span class="tag" id="mapTag">MATHURA DISTRICT</span>
+            <span class="tag" id="mapTag">BALDEO • MATHURA</span>
             <h3 id="mapHeading">Shri Dauji Maharaj Temple (Baldeo)</h3>
             <p id="mapAddress" style="margin-top: 8px; color: var(--text-muted); font-size: 0.92rem;">
               Baldeo (Dauji), Mathura, Uttar Pradesh 281301
             </p>
             <p id="mapNote" style="margin-top: 10px; font-size: 0.88rem; color: var(--text-dark);">
-              Dedicated to Lord Balarama (Dauji Maharaj) and Revti Maiya—a cornerstone of Braj devotion and community seva.
+              Dedicated to Lord Balarama (Dauji Maharaj) and Revti Maiya in Baldeo near Mathura.
             </p>
           </div>
           <a id="mapExternalLink" href="https://www.google.com/maps/search/?api=1&query=Shri+Dauji+Maharaj+Temple+Baldeo+Mathura" target="_blank" class="gmap-link" data-i18n="openGmap">
@@ -762,14 +750,17 @@
     </div>
   </section>
 
-  <!-- Group Members Directory -->
   <section id="members">
     <div class="container">
       <div class="section-header">
         <h2 class="section-title" data-i18n="membersTitle">Daan Dharm Mathura Dau Ji — Members</h2>
         <p class="section-subtitle" data-i18n="membersSub">
-          Search group members and seva coordinators. Edit the <code>MEMBERS_DATA</code> list in the code to add or update names anytime.
+          Every member in our group is an equal part of our family-help mission.
         </p>
+      </div>
+
+      <div class="inclusive-banner" data-i18n="inclusiveNote">
+        🙏 Everyone Matters: Our group has many caring members helping families every day. If your name is not yet listed below or needs an update, please do not feel bad—every single member is valued equally, and group admins can add more names anytime in MEMBERS_DATA.
       </div>
 
       <div class="member-controls">
@@ -781,25 +772,24 @@
     </div>
   </section>
 
-  <!-- Donation & UPI QR Section -->
   <section id="donate" class="donate-bg">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title" data-i18n="donateTitle">Seva Contribution & UPI QR</h2>
+        <h2 class="section-title" data-i18n="donateTitle">Family Help Contribution & UPI QR</h2>
         <p class="section-subtitle" data-i18n="donateSub">
-          Enter your official group UPI ID and amount to generate a scannable QR code for instant seva contributions.
+          Fixed official group UPI ID so no visitor can alter the payment destination. Choose an amount and scan the QR code.
         </p>
       </div>
 
       <div class="donate-card">
         <div>
-          <label for="upiInput" style="font-weight: 700; display: block;" data-i18n="upiLabel">Group UPI ID (Editable):</label>
-          <div class="upi-row">
-            <input type="text" id="upiInput" class="upi-input" value="daandharm.dauji@upi" oninput="updateQR()" />
-            <button class="copy-btn" onclick="copyUPI()" id="copyBtn" data-i18n="copyBtn">Copy UPI</button>
+          <label style="font-weight: 700; display: block;" data-i18n="upiLabel">Official Group UPI ID (Fixed):</label>
+          <div class="locked-upi-box">
+            <span class="locked-upi-text" id="fixedUpiDisplay">daandharm.dauji@upi</span>
+            <button type="button" class="copy-btn" onclick="copyUPI()" id="copyBtn" data-i18n="copyBtn">Copy UPI</button>
           </div>
 
-          <label style="font-weight: 700; display: block; margin-top: 10px;" data-i18n="amtLabel">Select Seva Amount (Optional):</label>
+          <label style="font-weight: 700; display: block; margin-top: 10px;" data-i18n="amtLabel">Select Help Amount (Optional):</label>
           <div class="amt-pills">
             <button type="button" class="amt-pill active" onclick="setAmount('', this)" data-i18n="anyAmt">Any Amount</button>
             <button type="button" class="amt-pill" onclick="setAmount('101', this)">₹101</button>
@@ -809,11 +799,11 @@
           </div>
 
           <p style="font-size: 0.85rem; color: var(--text-muted);" data-i18n="donateTip">
-            Tip: Replace <code>daandharm.dauji@upi</code> with your verified UPI ID in the box or directly inside the HTML file before sharing publicly.
+            Set your official UPI ID once inside OFFICIAL_UPI_ID in the script before publishing to GitHub.
           </p>
 
-          <a href="https://wa.me/919536136228?text=Radhe%20Radhe!%20I%20would%20like%20to%20share%20my%20Seva%20contribution%20details%20for%20Daan%20Dharm%20Mathura%20Dau%20Ji." target="_blank" class="wa-btn" data-i18n="waConfirm">
-            💬 Confirm Seva on WhatsApp
+          <a href="https://wa.me/919536136228?text=Radhe%20Radhe!%20I%20would%20like%20to%20support%20family%20help%20under%20Daan%20Dharm%20Mathura%20Dau%20Ji." target="_blank" class="wa-btn" data-i18n="waConfirm">
+            💬 Confirm Help on WhatsApp
           </a>
         </div>
 
@@ -826,25 +816,27 @@
     </div>
   </section>
 
-  <!-- Footer -->
   <footer>
     <p>🙏 <strong data-i18n="brand">Daan Dharm Mathura Dau Ji</strong> • <span data-i18n="footerTag">Radhe Radhe • Jai Dau Ji Maharaj</span> 🙏</p>
     <p style="font-size: 0.8rem; margin-top: 6px; opacity: 0.8;" data-i18n="footerNote">
-      Published on GitHub Pages • Community Seva & Information Portal
+      Published on GitHub Pages • Family Help & Information Portal
     </p>
   </footer>
 
   <script>
-    /* -------------------- 1. MEMBERS LIST (EDITABLE) -------------------- */
+    const OFFICIAL_UPI_ID = "daandharm.dauji@upi";
+    document.getElementById("fixedUpiDisplay").textContent = OFFICIAL_UPI_ID;
+
     const MEMBERS_DATA = [
-      { name: "Group Admin (Seva Lead)", role: "Group Admin", note: "Daan Dharm Mathura Dau Ji" },
-      { name: "Annu Om Medical", role: "Seva Member", note: "जय श्री राम • Medical & Help" },
-      { name: "Avdhesh Rastogi", role: "Seva Member", note: "Jay Mahakal • Community Support" },
-      { name: "Dinesh Pandit Ji Bhardwaj", role: "Pandit / Seva Member", note: "Urgent calls only • Dharm & Seva" },
-      { name: "Gopi Dau Ji", role: "Devotee & Member", note: "Radhe Radhe • Braj Seva" },
-      { name: "Guru Ji Daouji", role: "Guide & Mentor", note: "Spiritual Guidance & Blessings" },
-      { name: "Shobit Yadav Murliwala", role: "Seva Member", note: "Community & Event Support" },
-      { name: "Om Sai Studio Parwai", role: "Media & Seva", note: "Event Coverage & Support" }
+      { name: "Group Admin (Help Lead)", role: "Group Admin", note: "Daan Dharm Mathura Dau Ji" },
+      { name: "Annu Om Medical", role: "Family Help Member", note: "जय श्री राम • Medical & Family Help" },
+      { name: "Avdhesh Rastogi", role: "Family Help Member", note: "Jay Mahakal • Family Support" },
+      { name: "Dinesh Pandit Ji Bhardwaj", role: "Pandit / Member", note: "Dharm & Family Help" },
+      { name: "Gopi Dau Ji", role: "Devotee & Member", note: "Radhe Radhe • Braj Family Support" },
+      { name: "Guru Ji Daouji", role: "Guide & Mentor", note: "Guidance & Blessings" },
+      { name: "Shobit Yadav Murliwala", role: "Family Help Member", note: "Family & Event Support" },
+      { name: "Om Sai Studio Parwai", role: "Media & Support", note: "Event Coverage & Support" },
+      { name: "All Seva Parivar Members", role: "Valued Group Members", note: "Every member helping families is part of our pride" }
     ];
 
     function renderMembers() {
@@ -859,7 +851,7 @@
       document.getElementById("memberCount").textContent =
         currentLang === "hi"
           ? `सदस्य दिखाए जा रहे हैं: ${filtered.length} / ${MEMBERS_DATA.length}`
-          : `Showing ${filtered.length} of ${MEMBERS_DATA.length} members`;
+          : `Showing ${filtered.length} of ${MEMBERS_DATA.length} listed members`;
 
       grid.innerHTML = filtered.map(m => {
         const initials = m.name.split(" ").filter(Boolean).slice(0, 2).map(w => w[0]).join("").toUpperCase();
@@ -876,7 +868,6 @@
       }).join("");
     }
 
-    /* -------------------- 2. GALLERY FILTER -------------------- */
     function filterGallery(category, btn) {
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
@@ -890,13 +881,12 @@
       });
     }
 
-    /* -------------------- 3. TEMPLE MAP SWITCHER -------------------- */
     const TEMPLES = {
       dauji: {
         tag: "BALDEO • MATHURA",
         title: "Shri Dauji Maharaj Temple (Baldeo)",
         address: "Baldeo (Dauji), Mathura, Uttar Pradesh 281301",
-        note: "Sacred temple of Dauji Maharaj and Revti Maiya in Baldeo near Mathura—central to our group's devotion.",
+        note: "Sacred temple of Dauji Maharaj and Revti Maiya in Baldeo near Mathura.",
         embedQuery: "Shri Dauji Maharaj Temple Baldeo Mathura",
         linkQuery: "Shri Dauji Maharaj Temple Baldeo Mathura"
       },
@@ -920,7 +910,7 @@
         tag: "VRINDAVAN • MATHURA",
         title: "Shri Radha Raman Ji Temple",
         address: "Bankey Bihari Colony, Vrindavan, Uttar Pradesh 281121",
-        note: "Sacred temple of Shri Radha Raman Ji established in 1542 CE in Vrindavan.",
+        note: "Sacred temple of Shri Radha Raman Ji in Vrindavan.",
         embedQuery: "Radha Raman Temple Vrindavan",
         linkQuery: "Radha Raman Temple Vrindavan"
       },
@@ -949,9 +939,7 @@
         `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(t.linkQuery)}`;
     }
 
-    /* -------------------- 4. UPI QR GENERATOR -------------------- */
     let selectedAmount = "";
-    let qrInstance = null;
 
     function setAmount(amt, btn) {
       selectedAmount = amt;
@@ -961,29 +949,27 @@
     }
 
     function updateQR() {
-      const upiId = (document.getElementById("upiInput").value || "daandharm.dauji@upi").trim();
       const payee = encodeURIComponent("Daan Dharm Mathura Dau Ji");
-      let upiUrl = `upi://pay?pa=${encodeURIComponent(upiId)}&pn=${payee}&cu=INR`;
+      let upiUrl = `upi://pay?pa=${encodeURIComponent(OFFICIAL_UPI_ID)}&pn=${payee}&cu=INR`;
       if (selectedAmount) {
         upiUrl += `&am=${encodeURIComponent(selectedAmount)}`;
       }
 
       const container = document.getElementById("qrcode");
       container.innerHTML = "";
-      qrInstance = new QRCode(container, {
+      new QRCode(container, {
         text: upiUrl,
         width: 175,
         height: 175
       });
 
       document.getElementById("qrSummary").textContent = selectedAmount
-        ? `${upiId} • ₹${selectedAmount}`
-        : `${upiId} • Any Amount`;
+        ? `${OFFICIAL_UPI_ID} • ₹${selectedAmount}`
+        : `${OFFICIAL_UPI_ID} • Any Amount`;
     }
 
     function copyUPI() {
-      const val = document.getElementById("upiInput").value;
-      navigator.clipboard.writeText(val).then(() => {
+      navigator.clipboard.writeText(OFFICIAL_UPI_ID).then(() => {
         const btn = document.getElementById("copyBtn");
         const old = btn.textContent;
         btn.textContent = currentLang === "hi" ? "कॉपी हो गया ✓" : "Copied ✓";
@@ -991,7 +977,6 @@
       });
     }
 
-    /* -------------------- 5. HINDI + ENGLISH TOGGLE -------------------- */
     let currentLang = "en";
     const I18N = {
       hi: {
@@ -1000,58 +985,51 @@
         navMap: "धाम नक्शा",
         navMembers: "सदस्य",
         navDonate: "दान / UPI",
-        heroBadge: "✨ राधे राधे • जय दाऊ जी महाराज • सेवा परमो धर्मः ✨",
+        heroBadge: "✨ राधे राधे • जय दाऊ जी महाराज • परिवार सहायता एवं सेवा ✨",
         heroTitle: "दान धर्म मथुरा दाऊ जी",
-        heroDesc: "अन्नदान, गौ सेवा, वस्त्र दान और समाज सेवा के लिए समर्पित हमारा सेवा परिवार—जहाँ हर कोई जुड़कर पुण्य और सहायता का हिस्सा बन सकता है।",
-        heroBtnDonate: "सेवा योगदान (UPI QR)",
+        heroDesc: "ज़रूरतमंद परिवारों की राशन, भोजन, वस्त्र और दैनिक सहायता के लिए समर्पित हमारा समूह—जहाँ हर कोई जुड़कर परिवारों की मदद कर सकता है।",
+        heroBtnDonate: "परिवार सहायता योगदान (UPI QR)",
         heroBtnMap: "ब्रज धाम नक्शा देखें",
-        galleryTitle: "पवित्र धाम और सेवा सहायक गैलरी",
-        gallerySub: "ब्रज धाम के दर्शन और सेवा कार्यों की झलक। आप अपनी ग्रुप फ़ोटो से आसानी से चित्र बदल सकते हैं।",
+        galleryTitle: "पवित्र धाम और परिवार सहायता गैलरी",
+        gallerySub: "बाँके बिहारी जी, राधा वल्लभ जी, राधा रमण जी, राधा रानी बरसाना, दाऊ जी मंदिर और परिवार सहायता के पल।",
         filterAll: "सभी (8)",
         filterDham: "पवित्र धाम (5)",
-        filterHelper: "सहायक व सेवा (3)",
+        filterFamily: "परिवार सहायता (3)",
         tagDham: "पवित्र धाम",
-        tagHelper: "सेवा व सहायक",
+        tagFamily: "परिवार सहायता",
         tBankeTitle: "बाँके बिहारी जी (वृंदावन)",
         tBankeDesc: "वृंदावन के आराध्य श्री बाँके बिहारी लाल जी के दर्शन।",
-        tBarsanaTitle: "राधा रानी जी (बरसाना)",
-        tBarsanaDesc: "भानुगढ़ पहाड़ी स्थित लाड़ली श्री राधा रानी जी का पावन धाम।",
-        tRamanTitle: "राधा रमण जी (वृंदावन)",
-        tRamanDesc: "वृंदावन का ऐतिहासिक व पावन श्री राधा रमण मंदिर।",
         tVallabhTitle: "राधा वल्लभ जी (वृंदावन)",
         tVallabhDesc: "रसिक परंपरा का पावन श्री राधा वल्लभ लाल मंदिर।",
+        tRamanTitle: "राधा रमण जी (वृंदावन)",
+        tRamanDesc: "वृंदावन का ऐतिहासिक व पावन श्री राधा रमण मंदिर।",
+        tBarsanaTitle: "राधा रानी जी (बरसाना)",
+        tBarsanaDesc: "भानुगढ़ पहाड़ी स्थित लाड़ली श्री राधा रानी जी का पावन धाम।",
         tDaujiTitle: "दाऊ जी / बलदेव जी (मथुरा)",
         tDaujiDesc: "बलदेव (मथुरा) स्थित श्री दाऊ जी महाराज मंदिर—हमारे समूह की प्रेरणा।",
-        hFoodTitle: "अन्नदान और भोजन सेवा",
-        hFoodDesc: "जरूरतमंदों और भक्तों को सम्मानपूर्वक भोजन व प्रसाद वितरण।",
-        hCareTitle: "सहायक हाथ और परिवार मदद",
-        hCareDesc: "कठिन समय में ज़रूरतमंद परिवारों के साथ खड़े रहना।",
-        hGauTitle: "गौ सेवा और चारा अभियान",
-        hGauDesc: "गौमाता के लिए हरा चारा, जल और देखभाल की व्यवस्था।",
-        aboutTitle: "दान धर्म मथुरा दाऊ जी के बारे में",
-        aboutSub: "समूह की जानकारी, पारदर्शिता और जुड़ने का सरल माध्यम।",
-        about1Title: "🕉️ हमारा उद्देश्य",
-        about1Desc: "दाऊ जी महाराज, बाँके बिहारी जी, राधा वल्लभ जी, राधा रमण जी और राधा रानी जी की कृपा से नियमित सेवा कार्य करना।",
-        about2Title: "🤝 स्पष्ट व पारदर्शी सेवा",
-        about2Desc: "कोई भी व्यक्ति समूह की जानकारी, सदस्यों और सेवा कार्यों को आसानी से देख सकता है।",
-        about3Title: "🌿 जुड़ना आसान",
-        about3Desc: "समय, सामग्री या UPI सहयोग—हर योगदान समाज सेवा को सशक्त बनाता है।",
+        fMealTitle: "परिवार राशन व भोजन सहायता",
+        fMealDesc: "ज़रूरतमंद परिवारों को राशन, भोजन सामग्री और आवश्यक मदद।",
+        fCareTitle: "प्रत्यक्ष परिवार सहयोग",
+        fCareDesc: "कठिन समय में परिवारों के साथ खड़े होकर सम्मानजनक सहायता।",
+        fChildTitle: "परिवार व बच्चों की मदद",
+        fChildDesc: "परिवारों की रोज़मर्रा की ज़रूरतों और बच्चों की पढ़ाई सामग्री में सहयोग।",
         mapTitle: "ब्रज धाम नक्शा (Maps)",
         mapSub: "किसी भी मंदिर पर क्लिक करके नक्शा और Google Maps दिशा-निर्देश देखें।",
         openGmap: "📍 Google Maps पर खोलें",
         membersTitle: "दान धर्म मथुरा दाऊ जी — सदस्य सूची",
-        membersSub: "सदस्यों और सेवा कार्यकर्ताओं को खोजें। कोड में MEMBERS_DATA बदलकर नए नाम जोड़ें।",
-        donateTitle: "सेवा दान और UPI QR कोड",
-        donateSub: "अपनी UPI ID और राशि चुनकर तुरंत स्कैन करने योग्य QR कोड तैयार करें।",
-        upiLabel: "समूह UPI ID (बदला जा सकता है):",
+        membersSub: "हमारे समूह के हर सदस्य का परिवार सहायता में समान योगदान और सम्मान है।",
+        inclusiveNote: "🙏 सभी सदस्य महत्वपूर्ण हैं: हमारे समूह में कई सम्मानित सदस्य परिवारों की मदद कर रहे हैं। यदि किसी का नाम अभी सूची में नहीं आया है या जुड़ना बाकी है, तो कृपया बुरा न मानें—हर सदस्य बराबर है और एडमिन MEMBERS_DATA में और नाम जोड़ सकते हैं।",
+        donateTitle: "परिवार सहायता दान और UPI QR कोड",
+        donateSub: "समूह की UPI ID तय (लॉक) है ताकि कोई भी उसे बदल न सके। राशि चुनें और QR कोड स्कैन करें।",
+        upiLabel: "आधिकारिक समूह UPI ID (बदला नहीं जा सकता):",
         copyBtn: "UPI कॉपी करें",
-        amtLabel: "सेवा राशि चुनें (वैकल्पिक):",
+        amtLabel: "सहायता राशि चुनें (वैकल्पिक):",
         anyAmt: "कोई भी राशि",
-        donateTip: "सुझाव: वेबसाइट लाइव करने से पहले daandharm.dauji@upi की जगह अपनी असली UPI ID डालें।",
-        waConfirm: "💬 WhatsApp पर सेवा पुष्टि करें",
+        donateTip: "कोड में OFFICIAL_UPI_ID के अंदर अपनी असली UPI ID डालकर GitHub पर सेव करें।",
+        waConfirm: "💬 WhatsApp पर सहायता पुष्टि करें",
         scanQr: "UPI से योगदान के लिए स्कैन करें",
         footerTag: "राधे राधे • जय दाऊ जी महाराज",
-        footerNote: "GitHub Pages पर प्रकाशित • सेवा एवं जनहित मंच"
+        footerNote: "GitHub Pages पर प्रकाशित • परिवार सहायता मंच"
       }
     };
 
@@ -1078,7 +1056,6 @@
       renderMembers();
     }
 
-    // Initialize on load
     renderMembers();
     updateQR();
   </script>
